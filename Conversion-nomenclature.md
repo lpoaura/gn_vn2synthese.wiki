@@ -13,8 +13,21 @@ cast(obs.item #>> '{observers,0,hidden}'
 - tout le reste, restitution précise (cd_nomenclature 5)
 
 # Nature d'objet géographique (champ `id_nomenclature_geo_object_nature`, nomenclature `Nature de l'objet géographique`)
-- A compléter !
-- normalement : lieu-dit => stationnel, précis => inventoriel
+- utilisation d'une table en bdd
+
+|type_mnemonique|cd_nomenclature|mnemonique |label_default|initial_value   |
++---------------+---------------+-----------+-------------+----------------+
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |garden          |
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |municipality    |
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |place           |
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |polygone        |
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |polygone_precise|
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |square          |
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |subplace        |
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |subplace_precise|
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |transect        |
+|NAT_OBJ_GEO    |In             |Inventoriel|Inventoriel  |transect_precise|
+|NAT_OBJ_GEO    |St             |Stationnel |Stationnel   |precise         |
 
 
 # Existence d'un floutage sur la données (champ : `id_nomenclature_blurring`, nomemclature `Existence d'un floutage sur la donnée`)
