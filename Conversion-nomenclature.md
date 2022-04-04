@@ -1,4 +1,5 @@
-# Documentation des choix faits pour le passage en synthèse
+# Documentation des choix faits pour le passage en synthèse 
+- script : https://github.com/lpoaura/gn_vn2synthese/blob/6d21c1c1610a0d397d882991b8203e545cb49648/addons/update_synthese.sql
 ## Niveaux de sensibilité (champ : `id_nomenclature_sensitivity`, nomenclature `Sensibilité`)
 - par défaut : diffusion à la précision maximale
 - données cachées : pas de diffusion 
